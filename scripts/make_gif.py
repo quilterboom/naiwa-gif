@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""把帧图片合成为 GIF 动图（奶龙动图技能内置工具）。
+"""把帧图片合成为 GIF 动图（奶蛙动图技能内置工具）。
 
 用法：
     python3 make_gif.py <frames目录> -o output.gif

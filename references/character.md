@@ -1,29 +1,29 @@
-# 奶龙角色一致性参考
+# 奶蛙角色一致性参考
 
-奶龙（Nailong）：第七印象原创 3D 动画 IP，黄色异星幼龙。生成任意帧时**角色形象以参考图为准**：`assets/nailong_prototype.jpeg`（用户提供原型图）锁形象，`assets/nailong_sticker_ref.jpg`（市面表情包图）锁渲染质感，文字描述仅作无参考图时的兜底。多帧之间保持角色、构图、质感一致，只改变动作/表情。
+奶蛙（Naiwa / Milk Frog）：2024 年网友用 AI 生成奶龙头像时模型"画歪"而诞生的网络迷因形象，保留奶龙的黄色身体基因、异化成青蛙形态，以夸张、荒诞、魔性著称。生成任意帧时**角色形象以参考图为准**：`assets/naiwa_prototype.jpeg`（用户提供原型图）锁形象，`assets/naiwa_sticker_ref.jpg`（市面表情包图）锁渲染质感，文字描述仅作无参考图时的兜底。多帧之间保持角色、构图、质感一致，只改变动作/表情。
 
 ## ⚠️ 形象铁律（曾经踩坑）
 
-1. **奶龙是软质 3D 渲染质感**（软胶光泽、柔和光影），不是扁平 2D——**禁止**在提示词里加 `flat 2D`、`thick outlines`、`sticker line art` 等风格词，会把形象带偏。
-2. **禁止虚构配件**：奶龙圆头**无耳朵、无犄角、无翅膀**，只有小爪爪和短尾巴——不要写 horns/wings/ears。
-3. **风格让位给参考图**：有参考图时提示词只写"外观、五官、配色、质感与 image N 完全一致"，不再叠加任何风格描述。
+1. **参考图优先于文字**：有参考图时提示词只写"外观、五官、配色、质感与 image N 完全一致"，**禁止叠加风格描述词**（`flat 2D`、`thick outlines`、`sticker line art` 等会把形象带偏）。
+2. **禁止虚构配件**：奶蛙是蛙形、**无耳朵、无犄角/龙角、无翅膀、无尾巴**——不要写 horns/wings/ears/tail。
+3. **构图基准锁定**：多帧生成全部以首帧为构图基准派生（见分帧原则 6），避免形象逐帧漂移。
 
-## 官方形象要点（来源：百度百科/官网）
+## 形象要点（来源：百度百科/媒体报道）
 
-- 奶黄色皮肤，圆滚滚体型，软质 3D 渲染
-- 圆润大脑袋、**无耳朵**，憨态可掬
-- 一双童真的大圆眼
-- duang duang 大肚腩（浅奶白色）
-- 小爪爪、短尾巴
-- 气质：呆萌可爱又带点小机灵，大吃货
+- **通体奶黄色**身体，软质渲染光泽
+- **梨形身材**：腹部隆起、下宽上窄，头小身体大
+- **绿色大凸眼**（眼球突出、绿色占比大）——与奶龙的圆眼带高光明显不同，是奶蛙最核心的识别点
+- 四肢纤细（细胳膊细腿），形似一只站立的青蛙
+- 表情夸张、魔性、癫狂；招牌动作是**捧腹大笑**（结尾必笑）
+- 气质：抽象、荒诞、搞笑，"符合我的精神状态"的电子嘴替
 
 ## 兜底提示词（无参考图时才用）
 
 ```
-A chubby milky-yellow baby dragon character (Nailong), soft glossy 3D render style,
-big rounded head with no ears, big innocent round eyes, big bouncy belly with
-cream-colored underside, small stubby claws, short tail, cute silly-smart expression,
-smooth soft lighting, plain white background
+A weirdly funny yellow frog-like meme character (Naiwa), pear-shaped body with huge
+bulging belly, small head, big bulging green eyes, thin stubby limbs, standing upright
+like a frog, soft glossy render texture, exaggerated crazy funny expression,
+plain white background
 ```
 
 ## 可选风格后缀（同一张动图内保持一致）
@@ -34,6 +34,7 @@ smooth soft lighting, plain white background
 | 场景插画 | `detailed background scene, soft lighting` |
 | 呆呆/呆萌表情包 | 动作描述里加 `dopey blank innocent expression, vacant stare, slightly open mouth, slow clumsy feel` |
 | 贱贱/欠揍表情包 | 动作描述里加 `smug cheeky mischievous grin, raised eyebrows, squinting eyes, exaggerated body sway` |
+| 魔性癫笑（奶蛙招牌） | 动作描述里加 `crazy wide-open mouth laughing, eyes bulging, holding belly, shaking with laughter` |
 
 ## 分帧设计原则
 
@@ -50,8 +51,9 @@ smooth soft lighting, plain white background
 | 场景 | 各帧动作描述（追加在角色提示词后） |
 |------|--------------------------------|
 | 挥手打招呼 | 1 站立微笑看镜头；2 右手举到肩高；3 右手举过头顶挥动；4 右手举到肩高；5 站立微笑看镜头；6 眨眼微笑 |
-| 呆呆挥手（奶龙默认气质） | 1 扭胯左·手挥左·呆呆放空嘴角微张；2 扭胯右·呆呆憨笑；3 扭胯左·歪头呆滞；4 扭胯右·无辜慢眨眼；5 扭胯左·大摆幅·呆呆张嘴；6 扭胯右·大摆幅·憨憨微笑 |
+| 呆呆挥手（奶蛙默认气质） | 1 扭胯左·手挥左·呆呆放空嘴角微张；2 扭胯右·呆呆憨笑；3 扭胯左·歪头呆滞；4 扭胯右·无辜慢眨眼；5 扭胯左·大摆幅·呆呆张嘴；6 扭胯右·大摆幅·憨憨微笑 |
 | 贱贱挥手（欠揍风） | 1 扭胯左·手挥左·挑眉眯眼贱笑；2 扭胯右·歪嘴奸笑；3 扭胯左·眨眼挑眉；4 扭胯右·露齿得意笑；5 扭胯左·大摆幅·斜眼坏笑；6 扭胯右·大摆幅·吐舌得意 |
+| 捧腹大笑（奶蛙招牌） | 1 张大嘴笑到前仰；2 双手捧腹浑身发抖；3 仰头癫狂大笑眼角飙泪；4 捧腹抖动；5 前仰后合；6 捧腹定格 |
 | 开心转圈 | 1 正面开心跳起；2 身体左转 45° 双臂张开；3 背面双臂张开；4 身体右转 45° 双臂张开；5 正面落地微笑；6 双手比耶 |
 | 点头答应 | 1 微笑平视；2 微笑低头（下巴靠近肚皮）；3 微笑抬头微微仰；4 微笑平视 |
 | 哭泣 | 1 眼眶湿润撇嘴；2 闭眼大哭眼角飙泪；3 睁眼泪汪汪抽泣；4 闭眼大哭眼角飙泪 |

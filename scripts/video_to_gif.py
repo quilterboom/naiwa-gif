@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""把视频转成丝滑循环 GIF（奶龙动图技能内置工具）。
+"""把视频转成丝滑循环 GIF（奶蛙动图技能内置工具）。
 
 用法：
     python3 video_to_gif.py input.mp4 -o output.gif

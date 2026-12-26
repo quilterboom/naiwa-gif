@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""给 GIF 加"从嘴里喊出来"的漫画喊话气泡（奶龙动图技能内置工具）。
+"""给 GIF 加"从嘴里喊出来"的漫画喊话气泡（奶蛙动图技能内置工具）。
 
 用法：
     python3 add_shout_text.py input.gif --text "被榨干了"
